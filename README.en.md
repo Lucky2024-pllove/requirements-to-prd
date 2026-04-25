@@ -11,6 +11,15 @@
   <a href="./README.md"><img alt="简体中文" src="https://img.shields.io/badge/简体中文-DFE0E5"></a>
 </p>
 
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="license"></a>
+  <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="version">
+  <a href="https://github.com/larksuite/cli"><img src="https://img.shields.io/badge/lark--cli-Feishu%20ops-orange" alt="lark-cli"></a>
+  <img src="https://img.shields.io/badge/Skill-pure%20SKILL.md-blueviolet" alt="SKILL">
+  <img src="https://img.shields.io/badge/agent--agnostic-SKILL.md%20ready-brightgreen" alt="agent agnostic">
+  <a href="https://github.com/Lucky2024-pllove/requirements-to-prd"><img src="https://img.shields.io/badge/GitHub-requirements--to--prd-181717?logo=github" alt="GitHub repository"></a>
+</p>
+
 ⬇️ [中文](./README.md) · `skill` · `prd` · `lark-cli` · `agent-agnostic`
 
 ---
