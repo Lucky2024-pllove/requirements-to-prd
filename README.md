@@ -1,14 +1,22 @@
-# requirements-to-prd
+<div align="center">
+  <h1>requirements-to-prd</h1>
+  <p>
+    <strong>零散需求 → 成体系、可验收的 PRD</strong><br>
+    面向 Agent 的开放 <strong>SKILL.md</strong>：把口头或草稿式需求，整理成可交付的 <strong>Markdown PRD</strong>（七层：机会、问题、洞察、方案、需求表达、优先级与版本、验证闭环；含 EARS / GWT、范围与自检）。本技能<strong>支持飞书</strong>：在配置好应用与权限后，可用 <strong>lark-cli</strong> 将定稿写入<strong>云文档或知识库</strong>。飞书侧步骤、占位符与权限见 <a href="./SKILL.md">SKILL.md</a> 与 <a href="./references/README.md">references/</a>。
+  </p>
+</div>
 
-**零散需求 → 完整 PRD（七层方法论）× 可选飞书 `lark-cli` 落地**
+<p align="center">
+  <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/English-DBEDFA"></a>
+  <a href="./README.md"><img alt="简体中文" src="https://img.shields.io/badge/简体中文-DFE0E5"></a>
+</p>
 
-面向 Agent 的开放 **SKILL.md** 技能：把口头/草稿式需求整理成可交付的 **Markdown PRD**；若你明确要求写入飞书，应通过官方 **`lark-cli` 真实执行**并回传链接或错误，**禁止**在未调用 CLI 时口头声称「已同步飞书」。
-
-⬇️ [English](README.en.md) · `skill` · `prd` · `lark-cli` · `agent-agnostic`
+⬇️ [English](./README.en.md) · `skill` · `prd` · `lark-cli` · `agent-agnostic`
 
 ---
 
-## 目录
+<details open>
+<summary><b>目录</b></summary>
 
 - [它解决什么问题](#它解决什么问题)
 - [Before / After](#before--after)
@@ -24,13 +32,15 @@
 - [免责声明](#免责声明)
 - [贡献与许可证](#贡献与许可证)
 
+</details>
+
 ---
 
 ## 它解决什么问题
 
-产品/项目早期只有**碎片化描述**时，团队需要一份**结构完整、可测试、可排期**的 PRD，便于设计、研发、测试、业务对齐；若组织使用飞书，还希望把定稿 PRD **挂到云文档或知识库**，避免复制粘贴失真、便于留痕。
+产品/项目早期只有**碎片化描述**时，团队需要一份**结构完整、可测试、可排期**的 PRD，便于设计、研发、测试、业务对齐。若要把定稿**同步到飞书**（**云文档**或**知识库**），还希望**少复制粘贴、版本可追踪**。
 
-**requirements-to-prd** 用 `SKILL.md` 约定七层叙事（机会 → 问题 → 洞察 → 方案 → 需求表达 → 优先级与版本 → 验证闭环）、EARS / GWT、范围与自检清单；飞书侧须通过 **`lark-cli`** 执行写入，命令与权限说明可查阅 `references/` 内的 lark 技能快照。**未配置飞书时仍只交付 Markdown**。
+**requirements-to-prd** 在 `SKILL.md` 里约定七层叙事、EARS / GWT、范围与自检清单；需要落地飞书时，通过 **`lark-cli`** 执行写入，命令与权限可查阅 `references/` 内 lark 技能快照。**未配置飞书时，默认只交付 Markdown。**
 
 ---
 
@@ -101,7 +111,7 @@ flowchart LR
 
 | 目标 | 示例提示 |
 |------|----------|
-| 仅 PRD | 「需求：……请严格按 SKILL.md 模板输出，§5 用 EARS 编号，§10 含 GWT，§11 含 MVP/Out of Scope。」 |
+| 仅 PRD | 「需求：……请严格按 SKILL.md 模板输出，第 5 节用 EARS 编号，第 10 节含 GWT，第 11 节含 MVP/Out of Scope。」 |
 | PRD + 配图信号 | 「若命中 diagram-guide 的配图条件，请补 Mermaid 流程图与数据关系说明。」 |
 | 飞书写入 | 「PRD 定稿后请用 lark-cli 在我提供的父节点下创建云文档，Markdown 来源为刚生成的正文；失败时贴完整错误。」 |
 

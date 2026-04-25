@@ -1,14 +1,22 @@
-# requirements-to-prd
+<div align="center">
+  <h1>requirements-to-prd</h1>
+  <p>
+    <strong>Fragmented input → a PRD you can review and ship</strong><br>
+    An open <strong>SKILL.md</strong> for agents: turn rough notes into a shippable <strong>Markdown PRD</strong> (seven layers: opportunity → problem → insight → solution → expression → prioritization & versions → validation; plus EARS / GWT, scope, and checklists). The skill <strong>supports Feishu</strong>: with your app and permissions set up, use <strong>lark-cli</strong> to publish the final PRD to <strong>Docs or Wiki</strong>. Feishu steps, placeholders, and scopes are in <a href="./SKILL.md">SKILL.md</a> and <a href="./references/README.en.md">references/</a>.
+  </p>
+</div>
 
-**Fragmented input → full PRD (seven-layer methodology) × optional Feishu `lark-cli` delivery**
+<p align="center">
+  <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/English-DBEDFA"></a>
+  <a href="./README.md"><img alt="简体中文" src="https://img.shields.io/badge/简体中文-DFE0E5"></a>
+</p>
 
-An open **SKILL.md** skill for agents: turns rough requirements into a shippable **Markdown PRD**. If you explicitly ask to publish to Feishu, the agent should **actually run** official **`lark-cli`** and return links or errors—**do not** claim “saved to Feishu” without invoking the CLI.
-
-⬇️ [中文](README.md) · `skill` · `prd` · `lark-cli` · `agent-agnostic`
+⬇️ [中文](./README.md) · `skill` · `prd` · `lark-cli` · `agent-agnostic`
 
 ---
 
-## Table of contents
+<details open>
+<summary><b>Table of contents</b></summary>
 
 - [What it solves](#what-it-solves)
 - [Before / After](#before--after)
@@ -24,13 +32,15 @@ An open **SKILL.md** skill for agents: turns rough requirements into a shippable
 - [Disclaimer](#disclaimer)
 - [Contributing & license](#contributing--license)
 
+</details>
+
 ---
 
 ## What it solves
 
-Early-stage product work often starts with **fragments**. Teams still need a **complete, testable PRD** that supports planning, estimation, and prioritization for design, engineering, QA, and stakeholders. If you use Feishu, you may also want the PRD **in Docs or Wiki** without copy-paste drift.
+Early-stage product work often starts with **fragments**. Teams still need a **complete, testable PRD** for design, engineering, QA, and stakeholders. If you want the PRD **in Feishu** (**Docs** or **Wiki**), you also want **less copy-paste** and a **traceable handoff**.
 
-**requirements-to-prd** encodes the seven-layer narrative (opportunity → problem → insight → solution → expression → prioritization & versions → validation), plus EARS / GWT, scope, and a checklist in `SKILL.md`. Feishu operations go through **`lark-cli`** and the mirrored lark notes under `references/`. **Without Feishu setup, the deliverable stays Markdown only.**
+**requirements-to-prd** encodes the seven-layer story, EARS / GWT, scope, and checklists in `SKILL.md`. For Feishu, runs go through **`lark-cli`** with notes under `references/`. **If Feishu is not set up, the default deliverable is Markdown only.**
 
 ---
 
@@ -101,7 +111,7 @@ Ask for **full Markdown** or a path to save locally; **do not** invoke `lark-cli
 
 | Goal | Example |
 |------|---------|
-| PRD only | “Requirement: … Follow SKILL.md; §5 EARS with IDs; §10 GWT; §11 MVP/Out of Scope.” |
+| PRD only | “Requirement: … Follow SKILL.md; section 5 EARS with IDs; section 10 GWT; section 11 MVP/Out of Scope.” |
 | PRD + diagrams | “If diagram-guide says to draw, add Mermaid flow + data/relationship sketch.” |
 | Feishu | “After sign-off, use lark-cli under my parent wiki node to create the doc from this Markdown; paste errors verbatim on failure.” |
 
